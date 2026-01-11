@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  color: #232222;
+  background-color: #f2f1ef;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0 5vw ;
+}
+
+@font-face {
+  font-family: "Sinoreta";
+  src: url("./fonts/Sinoreta_PERSONAL_USE_ONLY.otf") format("opentype");
+  font-weight: normal;
+}
